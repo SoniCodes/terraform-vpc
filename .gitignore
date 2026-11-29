@@ -1,0 +1,6 @@
+# Provider programs downloaded by terraform init
+.terraform/
+
+# State files and their backups
+*.tfstate
+*.tfstate.*
