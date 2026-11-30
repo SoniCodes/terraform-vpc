@@ -70,10 +70,10 @@ resource "aws_route_table" "public-rt" {
   }
 }
 
-  moved {
-    from = aws_route_table.rt
-    to = aws_route_table.public-rt
-  }
+moved {
+  from = aws_route_table.rt
+  to   = aws_route_table.public-rt
+}
 
 resource "aws_route_table" "private-rt" {
   vpc_id = aws_vpc.main.id
